@@ -6,6 +6,7 @@
 			"outputs": ["dist/**", "build/**", ".next/**", "!.next/cache/**"]
 		},
 		"build:doc": {
+			"env": ["SITE_BASE"],
 			"dependsOn": ["^build"],
 			"outputs": ["build/**"]
 		},
