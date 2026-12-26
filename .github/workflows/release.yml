@@ -19,7 +19,9 @@ jobs:
   docgen:
     needs: code
     permissions:
-      contents: write
-    uses: justland/.github/.github/workflows/pnpm-docs.yml@main
+      contents: write # push to gh-pages
+    uses: repobuddy/.github/.github/workflows/pnpm-pages-deploy.yml@v2
     with:
       publish-dir: ./docusaurus/build
+      build-command: pnpm build && pnpm build:doc
+      node-version: lts/*
