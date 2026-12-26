@@ -9,7 +9,7 @@ const config = {
 	title: 'just-web',
 	tagline: 'A clean application framework',
 	url: 'https://justland.github.io',
-	baseUrl: '/',
+	baseUrl: process.env.SITE_BASE ?? '/',
 	onBrokenLinks: 'throw',
 	onBrokenMarkdownLinks: 'warn',
 	favicon: 'img/favicon.ico',
